@@ -1,0 +1,18 @@
+# Keil build outputs
+*.o
+*.d
+*.axf
+*.hex
+*.map
+*.lnp
+*.dep
+*.htm
+*.sct
+*.iex
+
+# Keil user/generated files
+*.uvguix.*
+EventRecorderStub.scvd
+
+# Keil build folder
+MDK-ARM/SmartSensorMonitor/*
