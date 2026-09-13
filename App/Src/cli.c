@@ -156,7 +156,10 @@ void CLI_Process(void)
     /* Nhận tất cả ký tự hiện có trong thanh ghi DR (Non-blocking polling) */
     while (UART_ReceiveChar(&ch))
     {
-        if (ch == '\r' || ch == '\n')
+				if(ch == '\n'){
+					continue;
+					}
+        else if (ch == '\r')
         {
             if (s_cli_index > 0)
             {
