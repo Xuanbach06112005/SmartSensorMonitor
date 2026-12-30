@@ -16,3 +16,7 @@ EventRecorderStub.scvd
 
 # Keil build folder
 MDK-ARM/SmartSensorMonitor/*
+
+# PlatformIO & VS Code generated files
+.pio/
+.vscode/

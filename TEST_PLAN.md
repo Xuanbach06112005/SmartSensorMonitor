@@ -38,7 +38,7 @@ Tài liệu này xác định 10 kịch bản kiểm thử (Test Cases) có cấ
     > 
     ```
   - Dấu nhắc dòng lệnh `> ` xuất hiện ở cuối.
-- **Tiêu chí**: [ ] PASS / [ ] FAIL
+- **Tiêu chí**: PASS
 
 ---
 
@@ -50,7 +50,7 @@ Tài liệu này xác định 10 kịch bản kiểm thử (Test Cases) có cấ
 - **Kết quả kỳ vọng (Expected)**:
   - LED PC13 đổi trạng thái (sáng -> tắt hoặc tắt -> sáng) đều đặn mỗi **1000 ms** (1 giây).
   - Nhịp nháy duy trì liên tục và đều đặn, không bị đơ giật.
-- **Tiêu chí**: [ ] PASS / [ ] FAIL
+- **Tiêu chí**: PASS
 
 ---
 
@@ -69,7 +69,7 @@ Tài liệu này xác định 10 kịch bản kiểm thử (Test Cases) có cấ
   - Giá trị nhiệt độ nằm trong dải [20.0°C - 35.0°C].
   - Giá trị độ ẩm nằm trong dải [45.0% - 80.0%].
   - Giá trị `Timestamp` phản ánh đúng thời gian hệ thống tính từ lúc khởi động.
-- **Tiêu chí**: [ ] PASS / [ ] FAIL
+- **Tiêu chí**: PASS 
 
 ---
 
@@ -81,7 +81,7 @@ Tài liệu này xác định 10 kịch bản kiểm thử (Test Cases) có cấ
 - **Kết quả kỳ vọng (Expected)**:
   - Lần 1 hiển thị: `Records: 3` (hoặc tương đương số giây đã trôi qua).
   - Lần 2 hiển thị: `Records: 8` (số lượng tăng chính xác tương ứng số giây đã chạy).
-- **Tiêu chí**: [ ] PASS / [ ] FAIL
+- **Tiêu chí**: fail (khi test hiện Records: 32 sau đó 5 giấy vẫn thế sau khi reset thì lúc đầu là 7 sau 10 giây lên 21 có vẻ giới hạn là 32 rồi k tăng nữa)
 
 ---
 
@@ -97,7 +97,7 @@ Tài liệu này xác định 10 kịch bản kiểm thử (Test Cases) có cấ
   - `status` báo: `Log Records: 32 / 32`.
   - Không xuất hiện hiện tượng vi điều khiển bị treo hay reset đột ngột.
   - LED PC13 vẫn nhấp nháy bình thường mỗi 1000 ms.
-- **Tiêu chí**: [ ] PASS / [ ] FAIL
+- **Tiêu chí**: PASS 
 
 ---
 
@@ -118,7 +118,7 @@ Tài liệu này xác định 10 kịch bản kiểm thử (Test Cases) có cấ
 
     > 
     ```
-- **Tiêu chí**: [ ] PASS / [ ] FAIL
+- **Tiêu chí**: [ ] PASS
 
 ---
 
@@ -135,7 +135,7 @@ Tài liệu này xác định 10 kịch bản kiểm thử (Test Cases) có cấ
 
     > 
     ```
-- **Tiêu chí**: [ ] PASS / [ ] FAIL
+- **Tiêu chí**: PASS 
 
 ---
 
@@ -145,7 +145,7 @@ Tài liệu này xác định 10 kịch bản kiểm thử (Test Cases) có cấ
   1. Gõ: `log count` và nhấn **Enter**.
 - **Kết quả kỳ vọng (Expected)**:
   - Terminal hiển thị: `Records: N` (với N là số bản ghi hiện tại từ 0 đến 32).
-- **Tiêu chí**: [ ] PASS / [ ] FAIL
+- **Tiêu chí**: [ ] PASS 
 
 ---
 
@@ -162,7 +162,7 @@ Tài liệu này xác định 10 kịch bản kiểm thử (Test Cases) có cấ
     ...
     ```
   - Các mốc `t` tăng dần đều đặn xấp xỉ 1000 ms.
-- **Tiêu chí**: [ ] PASS / [ ] FAIL
+- **Tiêu chí**: [ ] PASS 
 
 ---
 
@@ -176,7 +176,7 @@ Tài liệu này xác định 10 kịch bản kiểm thử (Test Cases) có cấ
   - Bước 1: Terminal in `Log cleared.`.
   - Bước 2: Terminal in `Records: 0` (hoặc 1 nếu vừa tròn 1 giây mới).
   - Bước 3: Terminal bắt đầu xuất bản ghi mới ghi nhận từ mốc `[0] t=...`.
-- **Tiêu chí**: [ ] PASS / [ ] FAIL
+- **Tiêu chí**: [ ] PASS 
 
 ---
 
